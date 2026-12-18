@@ -61,7 +61,7 @@ footer a{color:#fff;font-weight:700}
 footer .foot-brand{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:8px}
 @media(max-width:640px){.nav-links{display:none}.hero{padding:64px 0 60px}section{padding:54px 0}.price.featured{transform:none}}
 
-.hero{background:radial-gradient(900px 480px at 90% -10%,rgba(250,204,21,.65),transparent 55%),radial-gradient(700px 420px at -10% 115%,rgba(56,189,248,.55),transparent 60%),linear-gradient(135deg,#0369a1,#0284c7 55%,#0ea5e9)}
+.hero{background-image:linear-gradient(90deg,rgba(0,0,0,.68),rgba(0,0,0,.38) 55%,rgba(0,0,0,.18)),url('../assets/rent-a-car/hero.jpg');background-size:cover;background-position:center}
 .btn-main{background:#facc15;color:#172554;box-shadow:0 12px 28px rgba(0,0,0,.22)}
 .logo{color:#0369a1}.kicker{color:#0284c7}
 .why-item>span{background:#0284c7}.price.featured{border-color:#facc15}.amount{color:#0369a1}
@@ -69,6 +69,12 @@ footer .foot-brand{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:8px
 .final{background:linear-gradient(135deg,#075985,#0284c7)}
 .final .btn-main{background:#facc15;color:#172554}
 
+
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.gallery-grid figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 10px 34px rgba(15,30,50,.14);background:#fff}
+.gallery-grid img{width:100%;height:260px;object-fit:cover;display:block}
+.gallery-grid figcaption{padding:14px 18px;font-weight:600;font-size:.98rem}
+.hero{background-size:cover;background-position:center}
 </style>
 </head>
 <body>
@@ -98,6 +104,7 @@ footer .foot-brand{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:8px
 <div class="card"><div class="icon">🏢</div><h3>Corporate Rentals</h3><p>Monthly plans for offices, teams and visiting executives.</p></div></div>
 </div></section>
 
+<section id="gallery"><div class="wrap"><h2>Inside CityDrive Rent A Car</h2><p>Real photos, real work — this is what your customers will see.</p><div class="gallery-grid"><figure><img src="../assets/rent-a-car/1.jpg" alt="Smiling customer receiving rental car keys" width="800" height="600" loading="lazy"><figcaption>Easy key handover</figcaption></figure><figure><img src="../assets/rent-a-car/2.jpg" alt="Happy family in a rental SUV on a road trip" width="800" height="600" loading="lazy"><figcaption>Family road trips</figcaption></figure><figure><img src="../assets/rent-a-car/3.jpg" alt="Hand holding car keys in front of a rental car fleet" width="800" height="600" loading="lazy"><figcaption>Clean, ready fleet</figcaption></figure></div></div></section>
 <section id="why" class="alt"><div class="wrap">
 <div class="section-head"><p class="kicker">Why Choose Us</p><h2>Why Customers Choose CityDrive Rent A Car</h2><p>We built this business on trust: clear prices, real results and support after you buy — not just before.</p></div>
 <div class="why-grid"><div class="why-item"><span>✓</span><div><h3>Clean, serviced cars</h3><p>Every car is washed, checked and fuel-ready before your trip.</p></div></div>

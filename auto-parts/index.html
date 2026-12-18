@@ -63,7 +63,7 @@ footer .foot-brand{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:8px
 
 body{background:#111114;color:#e8e8ec}
 header{background:rgba(17,17,20,.94);border-bottom:1px solid rgba(255,255,255,.08);color:#fff}
-.hero{background:radial-gradient(900px 480px at 88% -10%,rgba(220,38,38,.55),transparent 58%),repeating-linear-gradient(45deg,rgba(255,255,255,.025) 0 14px,transparent 14px 28px),linear-gradient(135deg,#09090b,#1c1c21 60%,#2a1215)}
+.hero{background-image:linear-gradient(90deg,rgba(0,0,0,.68),rgba(0,0,0,.38) 55%,rgba(0,0,0,.18)),url('../assets/auto-parts/hero.jpg');background-size:cover;background-position:center}
 .btn-main{background:#dc2626;color:#fff;box-shadow:0 12px 28px rgba(220,38,38,.35)}
 .logo{color:#fff}.logo small{color:#f87171;opacity:1}.kicker{color:#ef4444}
 .card,.price,.testi,details{background:#1b1b20;color:#e8e8ec;border:1px solid rgba(255,255,255,.07);box-shadow:0 10px 34px rgba(0,0,0,.4)}
@@ -72,6 +72,12 @@ header{background:rgba(17,17,20,.94);border-bottom:1px solid rgba(255,255,255,.0
 .price li:before{color:#ef4444}.stars{color:#facc15}
 .final{background:linear-gradient(135deg,#450a0a,#991b1b)}
 
+
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.gallery-grid figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 10px 34px rgba(15,30,50,.14);background:#fff}
+.gallery-grid img{width:100%;height:260px;object-fit:cover;display:block}
+.gallery-grid figcaption{padding:14px 18px;font-weight:600;font-size:.98rem}
+.hero{background-size:cover;background-position:center}
 </style>
 </head>
 <body>
@@ -101,6 +107,7 @@ header{background:rgba(17,17,20,.94);border-bottom:1px solid rgba(255,255,255,.0
 <div class="card"><div class="icon">🛑</div><h3>Brakes</h3><p>Pads, discs and brake components from trusted brands.</p></div></div>
 </div></section>
 
+<section id="gallery"><div class="wrap"><h2>Inside AutoParts Hub</h2><p>Real photos, real work — this is what your customers will see.</p><div class="gallery-grid"><figure><img src="../assets/auto-parts/1.jpg" alt="Assorted auto parts on a store counter with shelves behind" width="800" height="600" loading="lazy"><figcaption>Parts in stock</figcaption></figure><figure><img src="../assets/auto-parts/2.jpg" alt="New brake disc and caliper close-up" width="800" height="600" loading="lazy"><figcaption>Brakes and suspension</figcaption></figure><figure><img src="../assets/auto-parts/3.jpg" alt="Tire and alloy wheel showroom interior" width="800" height="600" loading="lazy"><figcaption>Tires and alloy wheels</figcaption></figure></div></div></section>
 <section id="why" class="alt"><div class="wrap">
 <div class="section-head"><p class="kicker">Why Choose Us</p><h2>Why Customers Choose AutoParts Hub</h2><p>We built this business on trust: clear prices, real results and support after you buy — not just before.</p></div>
 <div class="why-grid"><div class="why-item"><span>✓</span><div><h3>Exact fitment guidance</h3><p>Share your model, year and part photo — we match before dispatch.</p></div></div>

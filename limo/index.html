@@ -63,7 +63,7 @@ footer .foot-brand{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:8px
 
 body{background:#0b0b0d;color:#ece7db}
 header{background:rgba(11,11,13,.94);border-bottom:1px solid rgba(212,175,55,.25);color:#fff}
-.hero{background:radial-gradient(900px 500px at 85% -10%,rgba(212,175,55,.42),transparent 58%),radial-gradient(650px 420px at -10% 115%,rgba(212,175,55,.22),transparent 60%),linear-gradient(135deg,#000,#17171c 60%,#241d0d)}
+.hero{background-image:linear-gradient(90deg,rgba(0,0,0,.68),rgba(0,0,0,.38) 55%,rgba(0,0,0,.18)),url('../assets/limo/hero.jpg');background-size:cover;background-position:center}
 .hero h1{font-family:Georgia,'Times New Roman',serif;letter-spacing:.5px}
 .btn-main{background:linear-gradient(135deg,#d4af37,#b8912a);color:#171205;box-shadow:0 12px 30px rgba(212,175,55,.35)}
 .logo{color:#fff;font-family:Georgia,serif}.logo small{color:#d4af37;opacity:1}.kicker{color:#d4af37}
@@ -74,6 +74,12 @@ header{background:rgba(11,11,13,.94);border-bottom:1px solid rgba(212,175,55,.25
 .section-head h2,.final h2{font-family:Georgia,serif}
 .final{background:linear-gradient(135deg,#171205,#3a2c08)}
 
+
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.gallery-grid figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 10px 34px rgba(15,30,50,.14);background:#fff}
+.gallery-grid img{width:100%;height:260px;object-fit:cover;display:block}
+.gallery-grid figcaption{padding:14px 18px;font-weight:600;font-size:.98rem}
+.hero{background-size:cover;background-position:center}
 </style>
 </head>
 <body>
@@ -103,6 +109,7 @@ header{background:rgba(11,11,13,.94);border-bottom:1px solid rgba(212,175,55,.25
 <div class="card"><div class="icon">🎬</div><h3>Events & Shoots</h3><p>Luxury cars for launches, photoshoots and special occasions.</p></div></div>
 </div></section>
 
+<section id="gallery"><div class="wrap"><h2>Inside RoyalRide Limo</h2><p>Real photos, real work — this is what your customers will see.</p><div class="gallery-grid"><figure><img src="../assets/limo/1.jpg" alt="Limousine interior with leather seats and starlight ceiling" width="800" height="600" loading="lazy"><figcaption>Luxury limo interior</figcaption></figure><figure><img src="../assets/limo/2.jpg" alt="Bride and groom beside a white wedding limousine" width="800" height="600" loading="lazy"><figcaption>Wedding limousine</figcaption></figure><figure><img src="../assets/limo/3.jpg" alt="Chauffeur opening the door of a black limousine" width="800" height="600" loading="lazy"><figcaption>Professional chauffeur service</figcaption></figure></div></div></section>
 <section id="why" class="alt"><div class="wrap">
 <div class="section-head"><p class="kicker">Why Choose Us</p><h2>Why Customers Choose RoyalRide Limo</h2><p>We built this business on trust: clear prices, real results and support after you buy — not just before.</p></div>
 <div class="why-grid"><div class="why-item"><span>✓</span><div><h3>Immaculate fleet</h3><p>Detailed before every booking, inside and out.</p></div></div>
