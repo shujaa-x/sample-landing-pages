@@ -1,162 +1,44 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GlowCare Aesthetic Clinic — Skin • Laser • Hair</title>
-<meta name="description" content="GlowCare Aesthetic Clinic sample landing page by Digital White. Advanced skin, laser and hair treatments by experienced specialists — safe procedures, natural results and honest advice before you spend a single rupee.">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;color:#1c2430;line-height:1.6;background:#fff}
-a{text-decoration:none}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:rgba(255,255,255,.92);border-bottom:1px solid rgba(0,0,0,.08)}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1120px;margin:0 auto;gap:16px;flex-wrap:wrap}
-.logo{font-size:1.35rem;font-weight:800;letter-spacing:.3px}
-.logo small{display:block;font-size:.68rem;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;opacity:.65}
-.nav-links a{margin-left:22px;font-weight:600;color:inherit;font-size:.95rem}
-.btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:700;font-size:1rem;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:2px solid rgba(255,255,255,.75)}
-.hero{color:#fff;padding:96px 0 88px;position:relative;overflow:hidden}
-.hero h1{font-size:clamp(2.2rem,5.5vw,3.8rem);line-height:1.12;max-width:720px;margin-bottom:20px}
-.hero p{font-size:1.15rem;max-width:620px;opacity:.94;margin-bottom:34px}
-.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
-.hero-stats{display:flex;gap:38px;flex-wrap:wrap;margin-top:52px}
-.hero-stats b{font-size:1.7rem;display:block}
-.hero-stats span{opacity:.85;font-size:.9rem}
-section{padding:76px 0}
-.section-head{text-align:center;max-width:680px;margin:0 auto 46px}
-.section-head .kicker{text-transform:uppercase;letter-spacing:3px;font-size:.78rem;font-weight:800}
-.section-head h2{font-size:clamp(1.8rem,4vw,2.5rem);margin:10px 0 12px;line-height:1.2}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
-.card{background:#fff;border-radius:18px;padding:30px 26px;box-shadow:0 10px 34px rgba(15,30,50,.09);border:1px solid rgba(15,30,50,.05)}
-.card .icon{font-size:2rem;margin-bottom:14px}
-.card h3{margin-bottom:9px;font-size:1.12rem}
-.card p{opacity:.78;font-size:.96rem}
-.alt{background:#f5f8fa}
-.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}
-.why-item{display:flex;gap:16px;align-items:flex-start}
-.why-item>span{flex:0 0 34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800}
-.why-item p{opacity:.78;font-size:.96rem}
-.price{background:#fff;border-radius:20px;padding:34px 28px;box-shadow:0 10px 34px rgba(15,30,50,.09);text-align:center;border:2px solid transparent}
-.price.featured{transform:scale(1.03)}
-.pkg-name{text-transform:uppercase;letter-spacing:2px;font-weight:800;font-size:.85rem}
-.amount{font-size:2rem;font-weight:800;margin:12px 0 2px}
-.sample-note{font-size:.78rem;opacity:.55;text-transform:uppercase;letter-spacing:1.5px}
-.price ul{list-style:none;margin:22px 0 28px;text-align:left}
-.price li{padding:8px 0;border-bottom:1px solid rgba(0,0,0,.06);font-size:.96rem}
-.price li:before{content:"✓ ";font-weight:800}
-.testi{background:#fff;border-radius:18px;padding:30px 26px;box-shadow:0 10px 34px rgba(15,30,50,.09)}
-.stars{letter-spacing:3px;font-size:1.05rem;margin-bottom:12px}
-.testi .name{font-weight:800;margin-top:16px}
-details{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:14px;box-shadow:0 6px 22px rgba(15,30,50,.07)}
-summary{font-weight:700;cursor:pointer;font-size:1.02rem}
-details p{margin-top:12px;opacity:.8}
-.final{color:#fff;text-align:center;padding:88px 0}
-.final h2{font-size:clamp(1.9rem,4.5vw,2.9rem);margin-bottom:16px;line-height:1.2}
-.final p{max-width:600px;margin:0 auto 32px;opacity:.93;font-size:1.08rem}
-footer{background:#0d131c;color:#c7d0dc;padding:42px 0;text-align:center;font-size:.95rem}
-footer a{color:#fff;font-weight:700}
-footer .foot-brand{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:8px}
-@media(max-width:640px){.nav{flex-direction:column;align-items:flex-start}.nav-links{display:flex;overflow-x:auto;max-width:100%;padding-bottom:6px}.nav-links a{margin:0 18px 0 0;white-space:nowrap}.hero{padding:64px 0 60px}section{padding:54px 0}.price.featured{transform:none}}
-
-.hero{background-image:linear-gradient(90deg,rgba(0,0,0,.68),rgba(0,0,0,.38) 55%,rgba(0,0,0,.18)),url('../assets/clinic/hero.jpg');background-size:cover;background-position:center}
-.btn-main{background:#fff;color:#0f766e;box-shadow:0 12px 28px rgba(0,0,0,.18)}
-.logo{color:#0f766e}.kicker{color:#0d9488}.card .icon{color:#0d9488}
-.why-item>span{background:#0d9488}.price.featured{border-color:#14b8a6}.amount{color:#0f766e}
-.price li:before{color:#0d9488}.stars{color:#f59e0b}
-.final{background:linear-gradient(135deg,#115e59,#0d9488)}
-
-
-.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
-.gallery-grid figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 10px 34px rgba(15,30,50,.14);background:#fff}
-.gallery-grid img{width:100%;height:260px;object-fit:cover;display:block}
-.gallery-grid figcaption{padding:14px 18px;font-weight:600;font-size:.98rem}
-.hero{background-size:cover;background-position:center}
-
-.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
-.photo-card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 34px rgba(15,30,50,.12);border:1px solid rgba(15,30,50,.05)}
-.photo-card img{width:100%;height:220px;object-fit:cover;display:block}
-.photo-card .body{padding:20px 22px 24px}
-.photo-card h3{margin-bottom:6px;font-size:1.12rem}
-.photo-card p{opacity:.78;font-size:.96rem}
-.photo-card .rate{font-size:1.35rem;font-weight:800;opacity:1;margin:10px 0 2px}
-.photo-card .specs{font-size:.9rem;opacity:.7;margin-bottom:16px}
-.btn-book{background:#111827;color:#fff;padding:11px 24px;font-size:.95rem}
-html{scroll-behavior:smooth}
-section[id],.hero[id],.final[id]{scroll-margin-top:92px}
-</style>
-</head>
-<body>
-<header><div class="nav">
-<div class="logo">GlowCare Aesthetic Clinic<small>Skin • Laser • Hair</small></div>
-<nav class="nav-links"><a href="#home">Home</a><a href="#services">Services</a><a href="#treatments">Treatments</a><a href="#gallery">Gallery</a><a href="#packages">Packages</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
-</div></header>
-
-<div class="hero" id="home"><div class="wrap">
-<h1>Look Fresh. Feel Confident. Glow Naturally.</h1>
-<p>Advanced skin, laser and hair treatments by experienced specialists — safe procedures, natural results and honest advice before you spend a single rupee.</p>
-<div class="hero-ctas"><a class="btn btn-main" href="#contact">Book Free Consultation</a><a class="btn btn-ghost" href="tel:+923000000000">Call +92 300 0000000</a></div>
-<div class="hero-stats">
-<div><b>10k+</b><span>Happy customers (sample)</span></div>
-<div><b>4.9★</b><span>Average rating (sample)</span></div>
-<div><b>7 Days</b><span>Open every week</span></div>
-</div>
-</div></div>
-
-<section id="services"><div class="wrap">
-<div class="section-head"><p class="kicker">What We Offer</p><h2>Our Services</h2><p>Everything you need, in one place — clear options, honest guidance and a team that actually picks up the phone.</p></div>
-<div class="grid"><div class="card"><div class="icon">✨</div><h3>HydraFacial & Skin Glow</h3><p>Deep cleansing, hydration and instant glow for dull, tired skin. Perfect before events.</p></div>
-<div class="card"><div class="icon">⚡</div><h3>Laser Hair Removal</h3><p>Smooth, hair-free skin with modern diode laser technology for all skin types.</p></div>
-<div class="card"><div class="icon">💉</div><h3>PRP Hair Treatment</h3><p>Your own growth factors to reduce hair fall and support natural regrowth.</p></div>
-<div class="card"><div class="icon">🌿</div><h3>Acne & Scar Treatment</h3><p>Targeted plans for acne, marks and scars — assessed by a specialist first.</p></div>
-<div class="card"><div class="icon">💎</div><h3>Botox & Fillers</h3><p>Subtle, natural-looking anti-ageing treatments by trained injectors.</p></div>
-<div class="card"><div class="icon">🧴</div><h3>Medical Skin Care</h3><p>Doctor-recommended routines and products matched to your skin type.</p></div></div>
-</div></section>
-
-<section id="treatments" class="alt"><div class="wrap"><div class="section-head"><p class="kicker">Treatments</p><h2>Popular Aesthetic Treatments</h2><p>Real treatment photos, clear sample prices and a specialist assessment before any treatment begins.</p></div><div class="photo-grid"><div class="photo-card"><img src="../assets/clinic/treatment-hydrafacial.jpg" alt="HydraFacial treatment at an aesthetic clinic" width="800" height="600" loading="lazy"><div class="body"><h3>HydraFacial</h3><p>Deep cleansing and hydration for a fresh, event-ready glow.</p><p class="rate">Rs. 4,999 / session</p><p class="sample-note">Sample price</p><a class="btn btn-book" href="https://wa.me/923000000000" target="_blank" rel="noopener">Book on WhatsApp</a></div></div><div class="photo-card"><img src="../assets/clinic/treatment-laser.jpg" alt="Laser hair removal treatment at an aesthetic clinic" width="800" height="600" loading="lazy"><div class="body"><h3>Laser Hair Removal</h3><p>Smooth, hair-free skin with modern laser technology.</p><p class="rate">Rs. 3,999 / session</p><p class="sample-note">Sample price</p><a class="btn btn-book" href="https://wa.me/923000000000" target="_blank" rel="noopener">Book on WhatsApp</a></div></div><div class="photo-card"><img src="../assets/clinic/treatment-prp.jpg" alt="Hair PRP treatment at an aesthetic clinic" width="800" height="600" loading="lazy"><div class="body"><h3>Hair PRP</h3><p>Supports reduced hair fall and healthier-looking hair growth.</p><p class="rate">Rs. 7,999 / session</p><p class="sample-note">Sample price</p><a class="btn btn-book" href="https://wa.me/923000000000" target="_blank" rel="noopener">Book on WhatsApp</a></div></div><div class="photo-card"><img src="../assets/clinic/treatment-glow.jpg" alt="Skin glow facial treatment at an aesthetic clinic" width="800" height="600" loading="lazy"><div class="body"><h3>Skin Glow Facial</h3><p>Brightening facial for dull, tired and uneven-looking skin.</p><p class="rate">Rs. 3,499 / session</p><p class="sample-note">Sample price</p><a class="btn btn-book" href="https://wa.me/923000000000" target="_blank" rel="noopener">Book on WhatsApp</a></div></div></div></div></section>
-<section id="gallery"><div class="wrap"><h2>Inside GlowCare Aesthetic Clinic</h2><p>Real photos, real work — this is what your customers will see.</p><div class="gallery-grid"><figure><img src="../assets/clinic/1.jpg" alt="Luxury aesthetic clinic reception interior" width="800" height="600" loading="lazy"><figcaption>Our clinic reception</figcaption></figure><figure><img src="../assets/clinic/2.jpg" alt="Laser hair removal treatment at an aesthetic clinic" width="800" height="600" loading="lazy"><figcaption>Laser hair removal</figcaption></figure><figure><img src="../assets/clinic/3.jpg" alt="Facial treatment in a bright modern clinic" width="800" height="600" loading="lazy"><figcaption>Signature facial treatments</figcaption></figure></div></div></section>
-<section id="why" class="alt"><div class="wrap">
-<div class="section-head"><p class="kicker">Why Choose Us</p><h2>Why Customers Choose GlowCare Aesthetic Clinic</h2><p>We built this business on trust: clear prices, real results and support after you buy — not just before.</p></div>
-<div class="why-grid"><div class="why-item"><span>✓</span><div><h3>Specialist-led treatments</h3><p>Every plan starts with a proper skin assessment, not a sales pitch.</p></div></div>
-<div class="why-item"><span>✓</span><div><h3>Safe, modern technology</h3><p>Certified machines and strict hygiene at every step.</p></div></div>
-<div class="why-item"><span>✓</span><div><h3>Natural results</h3><p>We enhance your features — never an overdone, artificial look.</p></div></div>
-<div class="why-item"><span>✓</span><div><h3>Honest pricing</h3><p>Clear package prices before treatment. No surprise charges later.</p></div></div></div>
-</div></section>
-
-<section id="packages"><div class="wrap">
-<div class="section-head"><p class="kicker">Packages</p><h2>Simple Sample Packages</h2><p>Transparent packages with no hidden charges. Prices below are sample prices for this demo page.</p></div>
-<div class="grid"><div class="price"><p class="pkg-name">Glow Starter</p><p class="amount">Rs. 4,999</p><p class="sample-note">Sample price</p><ul><li>HydraFacial session</li><li>Skin analysis</li><li>Home-care routine</li><li>Free follow-up check</li></ul><a class="btn" href="#contact">Book Now</a></div>
-<div class="price featured"><p class="pkg-name">Glow Plus</p><p class="amount">Rs. 9,999</p><p class="sample-note">Sample price</p><ul><li>HydraFacial + LED therapy</li><li>PRP or laser session</li><li>Personal treatment plan</li><li>Priority booking</li></ul><a class="btn" href="#contact">Book Now</a></div>
-<div class="price"><p class="pkg-name">Complete Care</p><p class="amount">Rs. 19,999</p><p class="sample-note">Sample price</p><ul><li>Full skin + hair plan</li><li>3 treatment sessions</li><li>Specialist reviews</li><li>WhatsApp support</li></ul><a class="btn" href="#contact">Book Now</a></div></div>
-</div></section>
-
-<section id="reviews" class="alt"><div class="wrap">
-<div class="section-head"><p class="kicker">Reviews</p><h2>What Customers Say</h2><p>Sample testimonials shown for design purposes.</p></div>
-<div class="grid"><div class="testi"><p class="stars">★★★★★</p><p>“My skin was dull for months. After two sessions the glow is real and nobody guessed I had treatment done.”</p><p class="name">Ayesha K.</p><p class="sample-note">Sample testimonial</p></div>
-<div class="testi"><p class="stars">★★★★★</p><p>“They explained everything before starting and never pushed extra treatments. Very professional clinic.”</p><p class="name">Fatima R.</p><p class="sample-note">Sample testimonial</p></div>
-<div class="testi"><p class="stars">★★★★★</p><p>“Hair fall reduced noticeably after my PRP plan. Clean clinic, friendly staff, honest prices.”</p><p class="name">Hassan M.</p><p class="sample-note">Sample testimonial</p></div></div>
-</div></section>
-
-<section id="faq"><div class="wrap">
-<div class="section-head"><p class="kicker">Questions</p><h2>Frequently Asked Questions</h2></div>
-<details><summary>Is the first consultation really free?</summary><p>Yes. Your first consultation and skin assessment are free, with no obligation to buy a package.</p></details>
-<details><summary>How many sessions will I need?</summary><p>It depends on your skin and goal. The specialist will give you a clear session plan at your consultation.</p></details>
-<details><summary>Is laser hair removal safe for my skin type?</summary><p>Modern diode laser is suitable for most skin types. We do a patch test and assessment first.</p></details>
-<details><summary>How do I book an appointment?</summary><p>Call or WhatsApp us on +92 300 0000000 and pick a time that suits you. Walk-ins are welcome when slots are free.</p></details>
-</div></section>
-
-<div class="final" id="contact"><div class="wrap">
-<h2>Ready to Get Started?</h2>
-<p>Message us today and our team will reply with the best option for you — no pressure, no hidden charges.</p>
-<div class="hero-ctas" style="justify-content:center"><a class="btn btn-main" href="tel:+923000000000">Book Free Consultation — +92 300 0000000</a><a class="btn btn-ghost" href="https://www.instagram.com/digital_white.co/" target="_blank" rel="noopener">Instagram</a></div>
-</div></div>
-
-<footer><div class="wrap">
-<p class="foot-brand">GlowCare Aesthetic Clinic</p>
-<p>Call / WhatsApp: +92 300 0000000</p>
-<p style="margin-top:14px">Sample landing page by <a href="https://www.instagram.com/digital_white.co/" target="_blank" rel="noopener">Digital White</a> — Building Brands</p>
-</div></footer>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home — GlowCare Aesthetic Clinic</title><style>:root{--color:#0f766e;--accent:#14b8a6;--dark:#042f2e}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#17202a;background:#fff;line-height:1.6}
+a{color:inherit}img{max-width:100%}
+.topbar{position:sticky;top:0;z-index:50;background:var(--dark);color:#fff;box-shadow:0 4px 20px rgba(0,0,0,.18)}
+.nav{max-width:1180px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.15rem;text-decoration:none}.brand small{display:block;font-weight:400;opacity:.75;font-size:.78rem}
+.menu{display:flex;gap:6px;flex-wrap:wrap;overflow-x:auto}
+.menu a{text-decoration:none;padding:9px 14px;border-radius:999px;font-weight:700;white-space:nowrap}
+.menu a:hover{background:rgba(255,255,255,.14)}.menu a.active{background:var(--accent);color:#111}
+.hero{min-height:82vh;display:flex;align-items:center;color:#fff;background-size:cover;background-position:center;position:relative}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.28))}
+.hero .wrap{position:relative}.wrap{max-width:1180px;margin:auto;padding:70px 20px;width:100%}
+.hero h1{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.05;margin:0 0 18px;max-width:760px}
+.hero p{font-size:1.18rem;max-width:650px}.kicker{text-transform:uppercase;letter-spacing:.16em;font-weight:800;color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#111;text-decoration:none;font-weight:800;padding:14px 24px;border-radius:999px;margin:8px 8px 0 0}
+.btn.alt{background:#fff;color:#111}.section{padding:20px 0}.alt{background:#f6f7f9}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;margin:0 0 14px}.lead{opacity:.8;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:30px}
+.card{background:#fff;border-radius:18px;padding:26px;box-shadow:0 10px 34px rgba(15,30,50,.09)}
+.photo-card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 34px rgba(15,30,50,.12)}
+.photo-card img{width:100%;height:260px;object-fit:cover;object-position:center;display:block}
+.photo-card .body{padding:22px}.rate{font-weight:800;color:var(--color);font-size:1.12rem}.sample{font-size:.82rem;opacity:.65}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:28px}
+.gallery figure{margin:0;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.gallery img{width:100%;height:280px;object-fit:cover;object-position:center;display:block}
+.gallery figcaption{padding:12px 16px;background:#fff;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px;margin-top:28px}
+.stat{background:var(--dark);color:#fff;border-radius:16px;padding:24px;text-align:center}.stat b{font-size:2rem;display:block;color:var(--accent)}
+.form{display:grid;gap:14px;background:#fff;padding:28px;border-radius:18px;box-shadow:0 10px 34px rgba(15,30,50,.1)}
+input,select,textarea{width:100%;padding:14px;border:1px solid #d5dbe3;border-radius:10px;font:inherit}
+button{border:0;cursor:pointer}.map{min-height:280px;border-radius:18px;background:linear-gradient(135deg,#e5e7eb,#cbd5e1);display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;font-weight:700}
+.cta{background:var(--dark);color:#fff;text-align:center}.footer{background:#0b0f14;color:#fff}.footer .wrap{padding:46px 20px}
+.footer a{margin-right:16px}.small{opacity:.72;font-size:.9rem}
+@media(max-width:640px){.hero{min-height:68vh}.menu{width:100%}.photo-card img{height:230px}}
+</style></head><body>
+<header class="topbar"><nav class="nav"><a class="brand" href="index.html">GlowCare Aesthetic Clinic<small>Skin • Laser • Hair</small></a><div class="menu"><a class="active" href="index.html">Home</a><a class="" href="about.html">About Us</a><a class="" href="services.html">Services</a><a class="" href="contact.html">Contact Us</a></div></nav></header>
+<section class="hero" style="background-image:url('../assets/clinic/hero.jpg')"><div class="wrap"><p class="kicker">Skin • Laser • Hair</p><h1>Look Fresh. Feel Confident. Glow Naturally.</h1><p>Premium aesthetic treatments with honest guidance, clean clinic care and results that still look like you.</p><a class="btn" href="services.html">View Services</a><a class="btn alt" href="contact.html">Contact Us</a></div></section>
+<section class="section"><div class="wrap"><p class="kicker">Featured</p><h2>Popular Right Now</h2><p class="lead">Real photos, clear sample prices and easy booking.</p><div class="grid"><article class="photo-card"><img src="../assets/clinic/treatment-hydrafacial.jpg" alt="HydraFacial" width="800" height="600" loading="lazy"><div class="body"><h3>HydraFacial</h3><p class="rate">Rs. 4,999 / session</p><p class="sample">Sample price</p><a class="btn" href="https://wa.me/923000000000">Book on WhatsApp</a></div></article><article class="photo-card"><img src="../assets/clinic/treatment-laser.jpg" alt="Laser Hair Removal" width="800" height="600" loading="lazy"><div class="body"><h3>Laser Hair Removal</h3><p class="rate">Rs. 3,999 / session</p><p class="sample">Sample price</p><a class="btn" href="https://wa.me/923000000000">Book on WhatsApp</a></div></article><article class="photo-card"><img src="../assets/clinic/treatment-prp.jpg" alt="Hair PRP" width="800" height="600" loading="lazy"><div class="body"><h3>Hair PRP</h3><p class="rate">Rs. 7,999 / session</p><p class="sample">Sample price</p><a class="btn" href="https://wa.me/923000000000">Book on WhatsApp</a></div></article></div></div></section>
+<section class="section alt"><div class="wrap"><h2>Inside GlowCare Aesthetic Clinic</h2><div class="gallery"><figure><img src="../assets/clinic/1.jpg" alt="GlowCare Aesthetic Clinic photo 1" width="800" height="600" loading="lazy"><figcaption>Inside GlowCare Aesthetic Clinic</figcaption></figure><figure><img src="../assets/clinic/2.jpg" alt="GlowCare Aesthetic Clinic photo 2" width="800" height="600" loading="lazy"><figcaption>Inside GlowCare Aesthetic Clinic</figcaption></figure><figure><img src="../assets/clinic/3.jpg" alt="GlowCare Aesthetic Clinic photo 3" width="800" height="600" loading="lazy"><figcaption>Inside GlowCare Aesthetic Clinic</figcaption></figure></div></div></section>
+<section class="section"><div class="wrap"><h2>What Customers Say</h2><div class="grid"><article class="card"><p>★★★★★</p><p>Clean, professional and easy to book. The whole process felt simple from first message to finish.</p><h3>Sample Customer</h3><p class="sample">Sample testimonial</p></article><article class="card"><p>★★★★★</p><p>Clear prices, honest advice and great communication. I would happily recommend them.</p><h3>Sample Client</h3><p class="sample">Sample testimonial</p></article><article class="card"><p>★★★★★</p><p>Premium experience without the stress. Everything was ready on time.</p><h3>Sample Guest</h3><p class="sample">Sample testimonial</p></article></div></div></section>
+<section class="cta"><div class="wrap"><h2>Ready to Get Started?</h2><p>Message us today for a quick, honest reply.</p><a class="btn" href="https://wa.me/923000000000">WhatsApp +92 300 0000000</a><a class="btn alt" href="contact.html">Contact Us</a></div></section>
+<footer class="footer"><div class="wrap"><h3>GlowCare Aesthetic Clinic</h3><p><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="contact.html">Contact Us</a></p><p class="small">Sample website by Digital White — Building Brands. <a href="https://www.instagram.com/digital_white.co/">Instagram @digital_white.co</a></p><p class="small">Dummy contact number: +92 300 0000000. Sample prices and reviews.</p></div></footer>
+</body></html>
