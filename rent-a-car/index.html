@@ -59,7 +59,7 @@ details p{margin-top:12px;opacity:.8}
 footer{background:#0d131c;color:#c7d0dc;padding:42px 0;text-align:center;font-size:.95rem}
 footer a{color:#fff;font-weight:700}
 footer .foot-brand{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:8px}
-@media(max-width:640px){.nav-links{display:none}.hero{padding:64px 0 60px}section{padding:54px 0}.price.featured{transform:none}}
+@media(max-width:640px){.nav{flex-direction:column;align-items:flex-start}.nav-links{display:flex;overflow-x:auto;max-width:100%;padding-bottom:6px}.nav-links a{margin:0 18px 0 0;white-space:nowrap}.hero{padding:64px 0 60px}section{padding:54px 0}.price.featured{transform:none}}
 
 .hero{background-image:linear-gradient(90deg,rgba(0,0,0,.68),rgba(0,0,0,.38) 55%,rgba(0,0,0,.18)),url('../assets/rent-a-car/hero.jpg');background-size:cover;background-position:center}
 .btn-main{background:#facc15;color:#172554;box-shadow:0 12px 28px rgba(0,0,0,.22)}
@@ -75,15 +75,27 @@ footer .foot-brand{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:8px
 .gallery-grid img{width:100%;height:260px;object-fit:cover;display:block}
 .gallery-grid figcaption{padding:14px 18px;font-weight:600;font-size:.98rem}
 .hero{background-size:cover;background-position:center}
+
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.photo-card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 34px rgba(15,30,50,.12);border:1px solid rgba(15,30,50,.05)}
+.photo-card img{width:100%;height:220px;object-fit:cover;display:block}
+.photo-card .body{padding:20px 22px 24px}
+.photo-card h3{margin-bottom:6px;font-size:1.12rem}
+.photo-card p{opacity:.78;font-size:.96rem}
+.photo-card .rate{font-size:1.35rem;font-weight:800;opacity:1;margin:10px 0 2px}
+.photo-card .specs{font-size:.9rem;opacity:.7;margin-bottom:16px}
+.btn-book{background:#111827;color:#fff;padding:11px 24px;font-size:.95rem}
+html{scroll-behavior:smooth}
+section[id],.hero[id],.final[id]{scroll-margin-top:92px}
 </style>
 </head>
 <body>
 <header><div class="nav">
 <div class="logo">CityDrive Rent A Car<small>Cars • With & Without Driver</small></div>
-<nav class="nav-links"><a href="#services">Services</a><a href="#why">Why Us</a><a href="#pricing">Packages</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<nav class="nav-links"><a href="#home">Home</a><a href="#services">Services</a><a href="#fleet">Fleet</a><a href="#gallery">Gallery</a><a href="#packages">Packages</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
 </div></header>
 
-<div class="hero"><div class="wrap">
+<div class="hero" id="home"><div class="wrap">
 <h1>Your Ride, Ready When You Are.</h1>
 <p>Clean, well-maintained cars for city trips, airport transfers, weddings and outstation travel — fair daily rates, quick booking and cars that actually show up on time.</p>
 <div class="hero-ctas"><a class="btn btn-main" href="#contact">Book Your Car</a><a class="btn btn-ghost" href="tel:+923000000000">Call +92 300 0000000</a></div>
@@ -104,6 +116,7 @@ footer .foot-brand{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:8px
 <div class="card"><div class="icon">🏢</div><h3>Corporate Rentals</h3><p>Monthly plans for offices, teams and visiting executives.</p></div></div>
 </div></section>
 
+<section id="fleet" class="alt"><div class="wrap"><div class="section-head"><p class="kicker">Luxury Fleet</p><h2>Our Luxury Cars</h2><p>Proper luxury cars with clear sample daily rates. Final rate depends on city, days and driver option.</p></div><div class="photo-grid"><div class="photo-card"><img src="../assets/rent-a-car/car-mercedes.jpg" alt="Mercedes-Benz S-Class luxury sedan" width="800" height="600" loading="lazy"><div class="body"><h3>Mercedes-Benz S-Class</h3><p>Flagship luxury sedan for executives and special arrivals.</p><p class="rate">Rs. 35,000 / day</p><p class="sample-note">Sample price</p><p class="specs">5 seats • Automatic • Chauffeur option</p><a class="btn btn-book" href="https://wa.me/923000000000" target="_blank" rel="noopener">Book on WhatsApp</a></div></div><div class="photo-card"><img src="../assets/rent-a-car/car-bmw.jpg" alt="BMW 7 Series luxury sedan" width="800" height="600" loading="lazy"><div class="body"><h3>BMW 7 Series</h3><p>Premium comfort, quiet cabin and a confident road presence.</p><p class="rate">Rs. 32,000 / day</p><p class="sample-note">Sample price</p><p class="specs">5 seats • Automatic • Chauffeur option</p><a class="btn btn-book" href="https://wa.me/923000000000" target="_blank" rel="noopener">Book on WhatsApp</a></div></div><div class="photo-card"><img src="../assets/rent-a-car/car-rangerover.jpg" alt="Range Rover Autobiography luxury SUV" width="800" height="600" loading="lazy"><div class="body"><h3>Range Rover Autobiography</h3><p>Luxury SUV comfort for family trips and VIP travel.</p><p class="rate">Rs. 40,000 / day</p><p class="sample-note">Sample price</p><p class="specs">5 seats • Automatic • 4x4</p><a class="btn btn-book" href="https://wa.me/923000000000" target="_blank" rel="noopener">Book on WhatsApp</a></div></div><div class="photo-card"><img src="../assets/rent-a-car/car-landcruiser.jpg" alt="Toyota Land Cruiser SUV" width="800" height="600" loading="lazy"><div class="body"><h3>Toyota Land Cruiser</h3><p>Powerful, spacious and ready for long highway journeys.</p><p class="rate">Rs. 30,000 / day</p><p class="sample-note">Sample price</p><p class="specs">7 seats • Automatic • 4x4</p><a class="btn btn-book" href="https://wa.me/923000000000" target="_blank" rel="noopener">Book on WhatsApp</a></div></div><div class="photo-card"><img src="../assets/rent-a-car/car-audi.jpg" alt="Audi A6 premium sedan" width="800" height="600" loading="lazy"><div class="body"><h3>Audi A6</h3><p>Refined premium sedan for business and city travel.</p><p class="rate">Rs. 25,000 / day</p><p class="sample-note">Sample price</p><p class="specs">5 seats • Automatic</p><a class="btn btn-book" href="https://wa.me/923000000000" target="_blank" rel="noopener">Book on WhatsApp</a></div></div><div class="photo-card"><img src="../assets/rent-a-car/car-lexus.jpg" alt="Lexus LX 570 luxury SUV" width="800" height="600" loading="lazy"><div class="body"><h3>Lexus LX 570</h3><p>Big luxury SUV with premium seats and smooth power.</p><p class="rate">Rs. 38,000 / day</p><p class="sample-note">Sample price</p><p class="specs">7 seats • Automatic • 4x4</p><a class="btn btn-book" href="https://wa.me/923000000000" target="_blank" rel="noopener">Book on WhatsApp</a></div></div></div></div></section>
 <section id="gallery"><div class="wrap"><h2>Inside CityDrive Rent A Car</h2><p>Real photos, real work — this is what your customers will see.</p><div class="gallery-grid"><figure><img src="../assets/rent-a-car/1.jpg" alt="Smiling customer receiving rental car keys" width="800" height="600" loading="lazy"><figcaption>Easy key handover</figcaption></figure><figure><img src="../assets/rent-a-car/2.jpg" alt="Happy family in a rental SUV on a road trip" width="800" height="600" loading="lazy"><figcaption>Family road trips</figcaption></figure><figure><img src="../assets/rent-a-car/3.jpg" alt="Hand holding car keys in front of a rental car fleet" width="800" height="600" loading="lazy"><figcaption>Clean, ready fleet</figcaption></figure></div></div></section>
 <section id="why" class="alt"><div class="wrap">
 <div class="section-head"><p class="kicker">Why Choose Us</p><h2>Why Customers Choose CityDrive Rent A Car</h2><p>We built this business on trust: clear prices, real results and support after you buy — not just before.</p></div>
@@ -113,14 +126,14 @@ footer .foot-brand{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:8px
 <div class="why-item"><span>✓</span><div><h3>24/7 roadside support</h3><p>One call and our team sorts it — wherever you are.</p></div></div></div>
 </div></section>
 
-<section id="pricing"><div class="wrap">
+<section id="packages"><div class="wrap">
 <div class="section-head"><p class="kicker">Packages</p><h2>Simple Sample Packages</h2><p>Transparent packages with no hidden charges. Prices below are sample prices for this demo page.</p></div>
 <div class="grid"><div class="price"><p class="pkg-name">City Day</p><p class="amount">Rs. 3,500/day</p><p class="sample-note">Sample price</p><ul><li>Economy car</li><li>100 km included</li><li>Free cancellation (sample)</li><li>24/7 support</li></ul><a class="btn" href="#contact">Book Now</a></div>
 <div class="price featured"><p class="pkg-name">Family Trip</p><p class="amount">Rs. 6,999/day</p><p class="sample-note">Sample price</p><ul><li>SUV / 7-seater</li><li>200 km included</li><li>Experienced driver option</li><li>Free cancellation (sample)</li></ul><a class="btn" href="#contact">Book Now</a></div>
 <div class="price"><p class="pkg-name">Premium</p><p class="amount">Rs. 12,999/day</p><p class="sample-note">Sample price</p><ul><li>Premium sedan / SUV</li><li>Unlimited city km (sample)</li><li>Chauffeur included</li><li>Priority support</li></ul><a class="btn" href="#contact">Book Now</a></div></div>
 </div></section>
 
-<section class="alt"><div class="wrap">
+<section id="reviews" class="alt"><div class="wrap">
 <div class="section-head"><p class="kicker">Reviews</p><h2>What Customers Say</h2><p>Sample testimonials shown for design purposes.</p></div>
 <div class="grid"><div class="testi"><p class="stars">★★★★★</p><p>“Car arrived clean and exactly on time for our airport run. Booking took two minutes on WhatsApp.”</p><p class="name">Bilal A.</p><p class="sample-note">Sample testimonial</p></div>
 <div class="testi"><p class="stars">★★★★★</p><p>“Booked an SUV for a family trip — comfortable, fair price, driver knew every route.”</p><p class="name">Sara N.</p><p class="sample-note">Sample testimonial</p></div>
